@@ -1,0 +1,10 @@
+[build]
+  # Zero-build static deployment of the complete STYLEWISE AI frontend in public/
+  # If you switch to the Vite React frontend, change base = "frontend", command = "npm install && npm run build", publish = "frontend/dist"
+  publish = "public"
+  functions = "netlify/functions"
+
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
